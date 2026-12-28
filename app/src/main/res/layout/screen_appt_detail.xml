@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="32dp">
+<TextView style="@style/HeaderTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Appointment Details"/>
+<TextView android:id="@+id/txtApptDetailTitle" style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp"/>
+<TextView android:id="@+id/txtApptDetailBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:textSize="16sp" android:textColor="@color/gray" android:lineSpacingExtra="10dp"/>
+<FrameLayout android:id="@+id/boxDetailMap" android:layout_width="match_parent" android:layout_height="190dp" android:layout_marginTop="14dp" android:background="@drawable/bg_input" android:padding="2dp">
+    <WebView android:id="@+id/webDetailMap" android:layout_width="match_parent" android:layout_height="match_parent"/>
+</FrameLayout>
+<Button android:id="@+id/btnOpenMap" style="@style/PrimaryButton" android:text="🧭 Navigate with Google Maps"/>
+<Button android:id="@+id/btnEditAppt" style="@style/SecondaryButton" android:text="Edit Appointment / Notes"/>
+<Button android:id="@+id/btnDeleteAppt" style="@style/SecondaryButton" android:text="Delete Appointment"/>
+<Button android:id="@+id/btnBackAppts" style="@style/SecondaryButton" android:text="Back to Appointments"/>
+    </LinearLayout>
+</ScrollView>

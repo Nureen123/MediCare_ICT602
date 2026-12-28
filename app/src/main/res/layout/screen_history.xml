@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="32dp">
+<TextView style="@style/HeaderTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Medication History"/>
+<TextView style="@style/HintText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Your personal intake log"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="20dp">
+   <TextView android:id="@+id/txtTakenCount" android:layout_width="0dp" android:layout_height="90dp" android:layout_weight="1" android:gravity="center" android:background="@drawable/bg_pale" android:textColor="@color/teal" android:textSize="18sp" android:textStyle="bold" android:text="0 Taken"/>
+   <Space android:layout_width="10dp" android:layout_height="1dp" />
+   <TextView android:id="@+id/txtSkippedCount" android:layout_width="0dp" android:layout_height="90dp" android:layout_weight="1" android:gravity="center" android:background="@drawable/bg_card" android:textColor="@color/navy" android:textSize="18sp" android:textStyle="bold" android:text="0 Skipped"/>
+</LinearLayout>
+<TextView style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="Recent Activity" />
+<LinearLayout android:id="@+id/listHistory" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="8dp"/>
+    </LinearLayout>
+</ScrollView>

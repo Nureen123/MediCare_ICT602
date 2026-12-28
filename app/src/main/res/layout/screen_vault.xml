@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="32dp">
+<TextView style="@style/HeaderTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Medication Vault"/>
+<TextView android:id="@+id/txtVaultCount" style="@style/HintText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5dp" android:text="Your medicines in one place"/>
+<Button android:id="@+id/btnVaultAdd" style="@style/PrimaryButton" android:text="+ Add New Medication"/>
+<Button android:id="@+id/btnVaultSearch" style="@style/SecondaryButton" android:text="Search Sample Medicine Directory"/>
+<LinearLayout android:id="@+id/listMeds" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="14dp"/>
+    </LinearLayout>
+</ScrollView>

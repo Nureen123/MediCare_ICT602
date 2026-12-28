@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp" android:paddingBottom="32dp">
+<TextView style="@style/HeaderTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Medication Details"/>
+<ImageView android:id="@+id/imgMedDetail" android:layout_width="106dp" android:layout_height="106dp" android:layout_gravity="center_horizontal" android:layout_marginTop="22dp" android:src="@drawable/ic_medicare" android:scaleType="centerCrop" android:contentDescription="Medication photo"/>
+<TextView android:id="@+id/txtDetailName" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:layout_marginTop="16dp" android:textSize="24sp" android:textStyle="bold" android:textColor="@color/navy"/>
+<TextView android:id="@+id/txtDetailInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:textSize="16sp" android:textColor="@color/gray" android:lineSpacingExtra="8dp"/>
+<Button android:id="@+id/btnDetailTaken" style="@style/PrimaryButton" android:text="✓ Mark Taken Today"/>
+<Button android:id="@+id/btnDetailSkip" style="@style/SecondaryButton" android:text="Mark as Skipped"/>
+<Button android:id="@+id/btnDetailEdit" style="@style/SecondaryButton" android:text="Edit Medication"/>
+<Button android:id="@+id/btnDetailDelete" style="@style/SecondaryButton" android:text="Delete Medication"/>
+<Button android:id="@+id/btnDetailBack" style="@style/SecondaryButton" android:text="Back to Vault"/>
+    </LinearLayout>
+</ScrollView>

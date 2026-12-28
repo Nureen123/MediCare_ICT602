@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/bg_launch" android:orientation="vertical" android:gravity="center_horizontal"
+    android:padding="24dp">
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
+    <ImageView android:layout_width="112dp" android:layout_height="112dp" android:padding="18dp"
+        android:background="@drawable/bg_logo_circle" android:src="@drawable/ic_medicare"
+        android:contentDescription="MediCare logo"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="24dp" android:text="MediCare" android:textColor="@color/white"
+        android:textStyle="bold" android:textSize="40sp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="Your Simplified Health Journey"
+        android:textColor="#DEF5F4" android:textSize="16sp" android:gravity="center"/>
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Welcome to a healthier, more organized you." android:textColor="@color/white"
+        android:textSize="22sp" android:textStyle="bold" android:gravity="center"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"
+        android:text="Manage medications and appointments in one place."
+        android:textColor="#D5F4F1" android:textSize="15sp" android:gravity="center"/>
+    <Button android:id="@+id/btnGetStarted" android:layout_width="match_parent" android:layout_height="56dp"
+        android:layout_marginTop="34dp" android:text="Get Started  →" android:textAllCaps="false"
+        android:textSize="17sp" android:textStyle="bold" android:textColor="@color/deep_navy" android:background="@drawable/bg_orange"/>
+    <Space android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="0.35"/>
+</LinearLayout>
